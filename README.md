@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Poyqraz"><img src="assets/hero.svg" alt="Poyraz Baydemir engineering systems profile" width="100%"></a>
+  <a href="https://github.com/Poyqraz"><img src="assets/hero.svg" alt="Poyraz Baydemir: mechanics, perception and autonomy in orbit" width="100%"></a>
 </p>
 
 <p align="center">
